@@ -1,0 +1,18 @@
+{
+  "locked_files_unchanged": 60,
+  "shots": 55,
+  "frames_in_timeline": 4428,
+  "smoke": true,
+  "proof_stills": 165,
+  "grid": [
+    1760,
+    1420
+  ],
+  "reverse_pose_matches": 165,
+  "nonidentical_jpegs": 90,
+  "max_image_mean_absolute_difference_out_of_255": 0.038292824074074076,
+  "ass_words": 413,
+  "srt_cues": 55,
+  "master_samples_per_channel": 7084800,
+  "loudness": "gain 2.6 LUFS -13.5 dBTP -2.6"
+}

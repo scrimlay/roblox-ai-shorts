@@ -1,0 +1,66 @@
+{
+ "objective": "Make In My Town 012 with lower Claude usage, built through the Codex link",
+ "kind": "general",
+ "criteria": [
+  {
+   "name": "147.6 s 1080x1920 film, 4428 frames, decodes clean",
+   "met": true,
+   "evidence": [
+    "decode.log",
+    "final-checks.log"
+   ]
+  },
+  {
+   "name": "Transcript at least 97% match",
+   "met": true,
+   "evidence": [
+    "mix-score.log"
+   ]
+  },
+  {
+   "name": "Monsters, twist and ending read on screen",
+   "met": true,
+   "evidence": [
+    "review-final.jpg",
+    "review-motion.jpg",
+    "review-54.jpg"
+   ]
+  }
+ ],
+ "iteration": 3,
+ "max_iterations": 6,
+ "modified_files": [
+  "monsters.js",
+  "shots.js",
+  "people.js",
+  "sound.py",
+  "captions.py",
+  "cover.js"
+ ],
+ "evidence": {
+  "build": {
+   "status": "pass",
+   "files": [
+    "final.mp4",
+    "final-checks.log"
+   ]
+  },
+  "tests": {
+   "status": "pass",
+   "files": [
+    "decode.log",
+    "mix-score.log"
+   ]
+  },
+  "regression": {
+   "status": "pass",
+   "files": [
+    "review-final.jpg",
+    "review-54.jpg"
+   ]
+  }
+ },
+ "outstanding_defects": [],
+ "blocker": null,
+ "next_action": "Owner review"
+}

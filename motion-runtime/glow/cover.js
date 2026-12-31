@@ -1,0 +1,1 @@
+S[0]=()=>{open(street,'snownight');snowing(-3);A(J,-.75,2.0,.12,'cry',{tear:1,heart:0,pitch:-.02,arm:[.1,.2],tilt:-.06});A(R,1.55,-.3,-.25,'laugh',{heart:1.4,arm:[.4,1.6],out:[.2,.1],lean:.05});A(8,-3.2,-2.4,.4,'laugh',{heart:1});HL(chest(R),46);ray(chest(R),.3,AQUA,1);bounceLit(0xdfe8ff,26,[-2,5,6]);C(.1,2.9,12,.1,2.75,1,7.4,.03,10.2)}

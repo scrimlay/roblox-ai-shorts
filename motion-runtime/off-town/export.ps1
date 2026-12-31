@@ -1,0 +1,1 @@
+ffmpeg -loglevel error -y -framerate 24 -i frames/%04d.jpg -i mix.wav -vf "scale=1080:1920,setsar=1,ass=story.ass,fade=out:st=149.53:d=0.5,format=yuv420p" -af "loudnorm=I=-15:TP=-1.5:LRA=9" -c:v h264_nvenc -cq 17 -b:v 0 -maxrate 14M -bufsize 28M -c:a aac -ar 48000 -b:a 192k -movflags +faststart video.mp4

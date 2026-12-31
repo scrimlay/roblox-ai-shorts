@@ -1,0 +1,1 @@
+Headless Chrome GPU render. Full FFmpeg decode, 3600 frames 150s, AAC matches scored mix first 149s by SHA256 and end trimmed in silence. Inspected encoded 30-shot check, preview and 26s and 73s strips. Faces and hair updated, deeper shadows and new skyline. Reuses staging, some repeated angles. No live screening or exhaustive foot contact check. Private only.

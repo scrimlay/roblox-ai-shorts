@@ -1,0 +1,2 @@
+Full decode passed
+Verified sequential word captions without overlaps.

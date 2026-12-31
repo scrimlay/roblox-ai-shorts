@@ -1,0 +1,36 @@
+let brick=paint(512,512,c=>{
+ c.fillStyle='#d3c6b9';c.fillRect(0,0,512,512)
+ for(let y=0;y<16;y++)for(let x=-1;x<8;x++){let n=202+Math.floor(44*R());c.fillStyle='rgb('+n+','+n+','+n+')';c.fillRect(x*64+y%2*32,32*y,62,30)}
+ for(let j=0;j<24000;j++){c.fillStyle=R()<.5?'#ffffff23':'#432c2c17';c.fillRect(R()*512,R()*512,2,2)}
+})
+function tile(o,x,y){
+ let tex=brick.clone();tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.repeat.set(x,y);tex.needsUpdate=true
+ o.material=o.material.clone();o.material.map=tex;o.receiveShadow=true
+}
+tile(floor,5,5)
+for(let block of fair.children.slice(0,15)){
+ let wall=block.children[0];tile(wall,1,wall.geometry.parameters.height/6||2)
+ for(let o of block.children){o.castShadow=true;o.receiveShadow=true}
+ for(let j of [-1,1]){
+ let tree=group(block,j*2.9,0,4.9)
+ cyl(tree,0,2,0,.17,4,0x694036)
+ for(let k=0;k<9;k++)ball(tree,cos(k*2.4),3.65+R()*2,sin(k*2.4),1.9,2.1,1.84,[0x43834a,0x87b546,0x356749][k%3])
+ tree.traverse(o=>{if(o.isMesh)o.castShadow=true})
+ }
+}
+tile(tower.children[0],2,8)
+for(let o of tower.children)o.receiveShadow=true
+for(let o of scanner.children)if(o.isMesh)o.receiveShadow=true
+const energy=await(await fetch('/energy.json')).json()
+function stride(a,v,dist,start,run){
+ let ph=v*2*PI,step=dist/2
+ a.g.position.set(.055*sin(ph),-.03,start+v*dist)
+ a.g.rotation.set(0,0,0)
+ a.legs.forEach((o,k)=>{
+ let f=(v+k*.5)%1,stance=run?.35:.5
+ let z=step*(stance/2-(f<stance?f:stance*(1-smooth((f-stance)/(1-stance)))))
+ o.rotation.x=-Math.asin(z/2)
+ o.position.y=-3+2*Math.cos(o.rotation.x)+.5*Math.abs(Math.sin(o.rotation.x))+(f<stance?0:(run?.51:.23)*sin(PI*(f-stance)/(1-stance))**2)
+ a.arms[k].rotation.set((k?1:-1)*(run?.93:.55)*sin(ph+.38),0,(k?1:-1)*.12)
+ })
+}

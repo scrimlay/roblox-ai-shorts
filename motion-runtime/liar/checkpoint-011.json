@@ -1,0 +1,66 @@
+{
+ "objective": "Make In My Town 011 with more over-the-top characters and animation",
+ "kind": "general",
+ "criteria": [
+  {
+   "name": "142 s 1080x1920 film exported, decodes clean",
+   "met": true,
+   "evidence": [
+    "probe.log",
+    "decode.log"
+   ]
+  },
+  {
+   "name": "Transcript at least 97% match",
+   "met": true,
+   "evidence": [
+    "transcript.txt",
+    "score.log"
+   ]
+  },
+  {
+   "name": "Characters and pops read on screen",
+   "met": true,
+   "evidence": [
+    "contact.jpg",
+    "motion.jpg",
+    "ending.jpg"
+   ]
+  }
+ ],
+ "iteration": 3,
+ "max_iterations": 6,
+ "modified_files": [
+  "shots.js",
+  "parts.js",
+  "sound.py",
+  "captions.py",
+  "cover.js"
+ ],
+ "evidence": {
+  "build": {
+   "status": "pass",
+   "files": [
+    "final.mp4",
+    "probe.log"
+   ]
+  },
+  "tests": {
+   "status": "pass",
+   "files": [
+    "score.log",
+    "levels.log"
+   ]
+  },
+  "regression": {
+   "status": "pass",
+   "files": [
+    "contact.jpg",
+    "ending.jpg"
+   ]
+  }
+ },
+ "outstanding_defects": [],
+ "blocker": null,
+ "next_action": "Owner review"
+}

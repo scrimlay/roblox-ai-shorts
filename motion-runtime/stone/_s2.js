@@ -1,0 +1,71 @@
+// 15 storm
+()=>{gale();flashy(.75);let D=dt*11;[[17,-2.8,0],[2,2.7,2],[6,-.6,-4],[13,3.4,-7]].forEach(([id,x,b],k)=>A(id,x,-9+b+D,0,'panic',{pose:over(go(id,'sprint',D,k*.3),headGrab(t,id)),hatOff:id==17?[-3*u,3*u,2*u]:undefined}));nell(.7,-6+D*.9,0,'wide',{pose:addP(go(NE,'sprint',D*.9),{N:[-.4,.6,0]},pulse(.1,.4,.9)),blink:false});C(-2+u,1.1,14,.2,4.6,0,14-u*2,-.12+.05*u);hit(.75,.4)},
+// 16 blown off their feet
+()=>{gale(1,24);let v=u;[[17,2.8,0,0],[3,-.2,-2,.12],[12,1.6,2.2,.2],[2,3.2,-3.5,.05],[8,-1.5,.8,.28]].forEach(([id,x,z,a],k)=>{let f=E(a+.12,a+.75),h=tossAt(a+.12,a+.75),X=x+1-7.5*f*(k==1?.6:1);A(id,X,z,-1.2*f+.3,'panic',{y:3.1*h,air:h>0,gz:5.6*f*(k%2?1:.8),gx:1.2*h,pose:mix(full({...framePose(1.7,.5,-.3),A0:[1.9,.8],A1:[1.9,.8]}),over(full(toss),flail(t,id)),E(a,a+.2)),blink:false})})
+ let p=nell(-.2,4.1,.9,'grit',{pose:act({...leanIn,F0:[-.7,0,.9],F1:[.7,0,-.9]},[.3,{S:[.7,.1,.1],A0:[2.3,.4,.8,1.8]}],[.65,{...framePose(1.4,.8,-.4)}])});extras.forEach((o,n)=>{let f=(dt*1.1+n*.13)%1;put(o,8-16*f,1+n*.45+sin(t*5+n),n%4,t*8,n,t*7,.8)});hit(.45,.4);linesOn=max(linesOn,.35);track(0,.5,12.6-1.4*u,.2,3.4,1.5,.12*sin(dt*3),11)},
+// 17 get up
+()=>{gale();let up=E(.25,.8),m=A(17,1.35,1.2,-1.1,'worry',{pose:mix(full({...fold,H:[0,.8,0],S:[.1,0,0]}),full(leanIn),up),y:.2*tossAt(.3,.7)}),p=nell(-1.25,1.5,1.2,'rage',{talk:true,blink:false,pose:act({...leanIn,S:[.6,0,0]},[.2,{...framePose(1.5,-.35,.1),F0:[-.6,0,.8],F1:[.6,0,-.7]},1.6],[.7,{S:[-.15,0,0],N:[0,0,0]}])});let P=here(p,.5,1,1.75);grab(p,0,P);grab(p,1,P);grab(m,0,P);grab(m,1,P);A(3,3.1,-6+10*u,0,'panic',{pose:over(go(3,'sprint',10*u),flail(t,3))});track(0,1.3,8.6-u,.12,3,2,.06*sin(t*6))},
+// 18 slipped
+()=>{gale();let k=E(.45,.72),D=dt*9,z=-7.5+min(D,9+3*k)+(k>0?1.2*k:0);put(pudl,0,.02,2.2,0,0,0,1.5);let on=u<.45;mum('smile',{x:2.4,z:9});cast[MU].g.visible=cast[MU].contact.visible=false
+ let p=nell(0,on?-7.5+D:lerp(.4,3,k),0,on?'grit':'shock',{y:on?0:1.7*tossAt(.45,.76)+.25*k,air:!on,gx:-1.35*k,blink:false,pose:on?go(NE,'sprint',D):over(mix(full(tuck),full(toss),k),flail(t,1),.7)});if(u>.74)splash(p.g.position.x,2,.74,0,.18);hit(.74*span(),.9);track(0,on?-7.5+D+.4:1.6,9.6-1.2*k,.5-.2*k,2.8,1.3,-.1*k,9)},
+...[19,20].map(b=>()=>{gale();let e=b==20,L=e?lerp(-2.2,-1.0,E(.05,.85)):-9,tug=pulse(.1,.25,.4,(dt*1.25)%1);put(crate,.75,0,3.05,0,.2,.12*tug,.72)
+ let p=nell(0,.6,.1,e?'panic':'grit',{lvl:L,n:[0,.35,-1],y:0,blink:false,pose:addP({...standP,H:[0,.5,0],F0:[-.7,0,1.35,-.2],F1:[.65,.12,2.15,-.9],S:[.25,0,0],N:[.1,.1,0]},{S:[-.6,.12,.1],N:[-.2,.1,0],H:[0,.05,-.25]},tug)})
+ if(!e){let P=here(p,.35,.15,1.6);for(let n of [0,1])grab(p,n,P)}else{for(let n of [0,1])grab(p,n,here(p,sides[n]*.95,.55+.3*sin(t*20+n),1.15))}
+ if(e)heat(NE,.12);if(e&&u>.48)F(NE,5.6-1.2*(u-.48),{a:.18,up:.6,dy:.08});else if(e)C(1.9,2.6,6.6,.25,.65,1.9,3.9-.5*u,-.08);else track(.3,1.4,6.7-.6*u,.42-.2*u,1.55,2.8,.04)}),
+// 21 crawl and grab
+()=>{gale();let k=E(.68,.8),c=dt*1.5,z=-1.2+min(dt,2.1)*.95+.2*sin(c*TAU);mum('smile',{z:4.2,yaw:PI})
+ let s0=sin(c*TAU),p=nell(0,z-1.9,0,u>.6?'grit':'cry',{y:.62,gx:1.12,air:true,blink:false,lvl:lerp(.3,1.15,u),pose:{...standP,H:[.08*s0,1.95,0],S:[-.35,.25*s0,0],N:[-.75,-.2*s0,0],F0:[-.6,.1+.4*max(0,s0),-.3,.9],F1:[.6,.1+.4*max(0,-s0),-.3,.9],A0:[2.3,.2,0,.4],A1:[2.3,.2,0,.4]}})
+ if(k<.02)for(let n of[0,1]){let r=sin(c*TAU+n*PI);grab(p,n,V(sides[n]*.85,.18+.4*max(0,r),z+1.7+.75*r))}else{grab(p,0,V(-.8,.2,z+1.3));grab(p,1,V(.3,2.5,z+2.3),k)}
+ cast[MU].g.visible=cast[MU].contact.visible=u>.6;if(u<.66)C(2.6-u,1.15,z+6.8,0,1.35,z+.4,6.2-.8*u,.06);else C(3.8,1.5,z+4,.1,1.8,z+1.3,6.2,-.08)},
+// 22 my mum's hand, 23 looked at her properly
+()=>{gale();flashy(.75);let m=mum('smile'),r=E(.5,.95),p=nell(-.5,2.75,PI-.15,u>.45?'wide':'cry',{lvl:1.5,blink:false,pose:addP(full({...framePose(1.35,-.1,-.25),F0:[-.55,0,.5],F1:[.55,0,-.6,.6]}),{N:[-.35,0,0]},r)});let H=grip(m,0);grab(p,1,H.clone().add(V(0,-.2,.22)));grab(p,0,H.clone().add(V(-.4,-.3,.15)),.9*E(.2,.4));C(lerp(3.1,4.2,r),lerp(3.1,2.2,r),lerp(5.6,8.2,r),lerp(.2,.1,r),lerp(2.75,3.35,r),1,lerp(3.4,6.9,r),.04*(1-r))},
+()=>{gale(u<.5?1:0);if(u>=.5)rainfall(0,0,3,9,22);let m=mum('smile'),p=nell(-.2,3.1,PI,'cry',{tear:true,blink:u>.2&&u<.24,lvl:1.55,pose:{...framePose(1.6,-.15,-.45),N:[-.45,.12,.06]}});for(let n of [0,1])grab(p,n,here(m,sides[1-n]*.35,.72,1.7));if(u<.48){C(-1.4,4.9,-1.5,-.2,3.55,3.1,4.6-u,-.03)}else F(MU,6.2-2.2*(u-.48),{a:.3-.25*u,up:-1.1,dy:.12});HL(V(0,4.5,3.6),3,0xffd0a0)},
+// 24 they were curled
+()=>{gale(0);rainfall(0,0,3,9,22);let m=mum('smile'),p=nell(-1.9,2.3,2.4,'sad',{lvl:1.6,pose:{...framePose(1.75,.1,-.15),A0:[.4,.1]}});let a=E(.1,.75),e0=world(m.elbow[1][1]),h=grip(m,0),P=grip(m,1).lerp(e0,a).add(V(0,.35,.3));grab(p,0,P);HL(V(-1,5,3.5),5,0xffd9a8);C(lerp(-1.4,2.2,u),6.3-.5*u,6,0,3.15,1,lerp(5.4,4.6,u),.03)},
+// 25 like she was holding something
+()=>{gale(0);rainfall(0,0,3,7,22);let m=mum('smile');nell(-2.5,1.6,2.1,'worry',{lvl:1.7,pose:{...framePose(1.8,.05,-.2),N:[-.2,-.1,.25]}});HL(V(0,4.6,2.8),6*u,0xffc27a);let a=-.7+1.2*u;C(9*sin(a),4.6,9*cos(a),0,3.5,.6,6.7-.9*u)},
+// 26 as big as a baby
+()=>{gale(0);let m=mum('smile'),k=E(.38,.72);motes(0,3.4,1.2,1.6,0xffc27a,.9*E(.2,.6),.6);let v=inArms(m,babe,k*(1+.12*sqz(.0)));hg.visible=true;hg.position.copy(v);hg.scale.setScalar(4.6*k);hg.material.opacity=.5*k*(1-.3*sin(t*3)**2);HL(V(v.x,v.y+.7,v.z+1.3),9*k,0xffc27a);nell(-2.3,2,2.2,u>.5?'cry':'worry',{tear:u>.5,lvl:1.75,pose:act(framePose(1.75,.05,-.1),[.5,{N:[-.05,-.2,.12],A0:[1.6,.2,.9,1.9],A1:[1.5,.2,.9,1.9]}])});C(.8-u,5.2,8,-.35,3.5,.9,6.8-1.6*u)},
+// 27 Grandad
+()=>{gale();let m=mum('smile',{x:2.2,z:-1.4,yaw:-.3});nell(1.5,1.2,-1.1,'cry',{lvl:1.8,tear:true,pose:{...framePose(1.7,.05,-.1),N:[-.15,.1+.3*E(0,.3),.1]}});let z=.2+.9*u;gramps(-1.55,z,.75,'sad',{talk:true,pose:addP(full(framePose(1.72,.3,-.1)),{N:[0,.2*sin(dt*2),.12]})});HL(V(-.4,5,4),7,0xffd2a0);if(u<.35)track(0,.3,9.2-u,-.2,3.4,2.5);else F(GD,6.6-.8*u,{a:-.3,dy:.13})},
+// 28 the night it happened
+()=>{town('night');lampPost.visible=true;BL(0xffb765,22,[3,6,4]);let k=E(.42,.55),st=1-k,sw=sin(dt*5.5)*st
+ let m=mum(k>.5?'smile':'worry',{lvl:-9,blink:undefined,x:.35*sw,pose:addP(mumP,{H:[.1*sw,-.14*abs(sin(dt*5.5))*st,0],S:[0,.22*sw,.12*sw],N:[.05,0,.1*sw]}),w:.1*abs(sw)});let v=inArms(m,babe,1,.18*sw+.03*sin(t*24)*st);HL(V(v.x-.3,v.y+1.2,v.z+2),5,0xffcf90);if(k>.5)motes(0,4,1,3,0xffd9a0,.6)
+ if(u<.42)track(0,.4,8.8-u,.35-.3*u,3.4,2.4,.03*sw);else C(-1.6+u,5.3,7.6,-.1,3.95,.7,5.5-1*u)},
+// 29 ten seconds
+()=>{town('night');lampPost.visible=true;BL(0xffb765,20,[3,6,4]);let L=lerp(-.5,1.7,E(.3,.95)),lk=pulse(.12,.3,.55),m=mum(lk>.4?'worry':'smile',{lvl:L,blink:u>.6&&u<.65,pose:addP(mumP,{N:[.22,.55,.05],S:[.1,.18,0]},lk)});inArms(m);heat(MU,.1);if(u>.24&&u<.55)C(2.2,1.7,6.6,0,1.1,.2,4.2-u,.05);else track(0,.4,u<.3?7.4:8.7-1.4*u,-.25+.3*u,3.3,2.6)},
+// 30 all night
+()=>{town(u>.55?'morning':'night');if(u<=.55){lampPost.visible=true;BL(0xffb765,18,[3,6,4])}let m=mum('smile',{lvl:lerp(1.8,6.4,E(0,.8)),still:u>.45,tear:u>.12&&u<.55,blink:u>.5?false:undefined,pose:mumP});inArms(m,babe,1,.02*sin(t*2));if(u>.66)cast[MU].hair.tail.rotation.set(0,0,0);if(u<.55)F(MU,6.4-1.2*u,{a:-.35+.3*u,dy:.2,up:.2});else C(1.5,2.4,14,0,3.6,0,7+7*(u-.55))},
+// 31 she gave it to me
+()=>{gale();mum('smile',{x:-1.6,z:-1.5,yaw:.2});gramps(3.1,-1.4,-.6,'cry',{});nell(.4,1.8,-.15+.4*E(.55,.8),'cry',{tear:true,lvl:lerp(1.75,2.1,u),pose:act({...framePose(1.7,.2,.25)},[.2,{S:[.05,0,0],N:[-.15,.1,.1]}],[.42,{S:[.3,0,.05],N:[.2,0,-.1],A0:[1.5,.1,.95,2],A1:[1.5,.1,.95,2]}],[.72,{S:[-.08,-.2,0],N:[-.15,-.5,.1]}])});HL(V(.4,4.5,5),4,0xffd2a0);F(NE,6.3-1.9*u,{a:.15-.3*u,dy:.1})},
+// 32 three two
+()=>{gale();flashy(.62);let L=lerp(1.9,2.5,u),tug=pulse(0,.4,1,(u*2)%1);let p=nell(0,1,.15,'panic',{lvl:L,blink:false,pose:addP({...framePose(1.75,.1,-.1),A0:[1,1.1,.2,.9],A1:[1,1.1,.2,.9]},{S:[.35,.4*sin(dt*18),0],N:[.3,0,0]},tug)});heat(NE,.25);if(u<.52)C(.8,1.7,7,0,1.7,1,4.4-u,.07);else F(NE,5.4-u,{a:.2,dy:.18,roll:-.07})},
+// 33 could have run
+()=>{gale();mum('smile',{x:1.9,z:.8,yaw:PI-.5});nell(-.4,1.4,PI-.1,'worry',{lvl:2.15,blink:false,pose:act(framePose(1.8,.1,0),[.08,{S:[.1,-.2,0],N:[-.1,-.35,0]}],[.52,{S:[0,.4,0],N:[-.15,.75,.1]}])});for(let [id,x,b] of [[6,-2.2,-1],[13,-.6,-4]])A(id,x,b-9*u,PI,'panic',{pose:go(id,'sprint',9*u)});HL(V(0,4,4),5,0xffd2a0);C(-1.3+.5*u,4.2,10,.3,2.9,0,7.9-.8*u,.02)},
+// 34 climbed into her arms
+()=>{gale();let m=mum('smile'),k=E(.28,.72),P=here(m,1.5,.25,1.42);if(k>=.98)carried('cry',2.35,{m,tear:true,blink:u>.88});else{let a=smooth(k),x=lerp(1.0,P.x,a),z=lerp(3.4,P.z,a),p=nell(x,z,lerp(PI+.2,TAU,E(.35,.95,k)),'grit',{y:P.y*a+1.1*sin(PI*k)*.6,gz:1.12*E(.4,1,k),air:k>.02,lvl:2.2,blink:false,pose:k>0?mix(full({...framePose(1.5,.5,-.4),A0:[2.4,.2],A1:[2.4,.2]}),full({...tuck,A0:[.9,.1,.5,1.5]}),k):act({...framePose(1.75,.1,-.3)},[.05,{...framePose(1.3,.5,-.5),A0:[2.2,.3],A1:[2.2,.3]},1.4])});if(k<.6)for(let n of[0,1])grab(p,n,here(m,(1-2*n)*.8,1.5,.9),E(.12,.3)*(1-k))}
+ HL(V(0,5,4.5),5,0xffd2a0);C(-.8-1.4*(1-u),2.7+1.2*u,10,.1,2.9+.6*u,.9,8.4-1.9*u,.02)},
+// 35 up to my chin
+()=>{let k=E(.5,.6);gale(u<.56?1:0);let m=mum('smile');carried(u<.75?'cry':'still',lerp(2.35,3.95,E(.02,.62)),{m,tear:u<.55,still:u>.6,blink:u>.8?true:undefined});HL(V(-.4,5,4.5),6-2*k,0xffd2a0);if(u<.4)C(1.2,4.4,8.6,.1,3.4,1,6.3-u,.03);else F(NE,5.6-1.1*u,{a:.05,dy:-.02,up:.4,side:.25})},
+// 36 except one thing
+()=>{gale(0);let m=mum('smile');carried('still',4,{m,still:true,blink:true});key.intensity=0;C(0,2.4,16,0,3.4,.6,11.5-1.5*u)},
+// 37 my heart, 38 for both of us
+()=>{gale(0);sun.intensity=.7;let m=mum('smile'),p=carried('still',4,{m,still:true,blink:true});thump(hg,p,.95);let v=hg.position;HL(V(v.x,v.y,v.z+1.2),14*beat1(),0xff8a3a);C(-.2,3.8,9,-.1,3.7,1.2,6.3-1.3*u-.1*beat1())},
+()=>{gale(0);sun.intensity=.7;let m=mum('smile'),p=carried('still',4,{m,still:true,blink:true});thump(hg,p,.95);let v=hg.position.clone(),k=E(.4,.62);HL(V(v.x,v.y+.3,v.z+1.2),15*beat1(),0xff8a3a);if(k>.01){thump(hg2,m,1.15*k);hg2.position.copy(here(m,-.1,1.3,.8))}heat(MU,k*(.3+.9*beat1()));heat(NE,.3+.7*beat1());motes(0,4,1.4,2.4,0xffa050,.7*k,.7);C(1.6*(u-.5),4,9.6,0,3.8,1,6.1+1.2*E(.35,.7)-.5*u)},
+// 39 the crack
+()=>{gale(0);let c=.5*span(),m=mum('smile',{lvl:lerp(6.6,3.4,E(.62,1))}),p=carried('still',4,{m,still:true,blink:u<.7,});heat(MU,.4+2.6*E(.2,.6));heat(NE,.4+2.2*E(.2,.6));let q=dt-c;burst(0,4.2,1.6,q,{n:46,sp:5,up:6,k:.42});wave(0,3.5,1.5,q*1.5,7);hit(c,1);HL(V(0,4.5,4),6+16*E(.3,.6),0xffa550);ray(0,4,-1.2,.35*E(.45,.6),0xffc070,.8);C(-.6+u,4.3,9,0,3.9,1,u<.45?5.4-u:7.2+.6*u)},
+// 40 you got so big
+()=>{town('sunset');let L=lerp(3.4,-1,E(0,.4)),m=mum('smile',{lvl:L,still:false,talk:true,tear:u>.5,blink:undefined,pose:addP(mumP,{N:[.06,-.12+.1*sin(dt*2),.08*sin(dt*1.7)],S:[0,.05*sin(dt*1.6),.03]})});heat(MU,1.2*(1-E(.2,.45)));let p=carried(u>.28?'smile':'wide',lerp(3.9,-1.5,E(.02,.4)),{m,tear:u>.3,add:{N:[-.05,.35*E(.2,.4),0]}});heat(NE,1.2*(1-E(.2,.45)));if(dt<1.2)burst(0,3.6,1.6,dt+.5,{n:40,sp:4,up:4,k:.3});motes(0,4,1,3,0xffd9a0,.8,.8);BL(0xffd2a0,14,[0,6,7]);C(-.3+.6*u,4.6,9,-.15,4.05,1,5.9-.7*u)},
+// 41 hugging statues
+()=>{town();ray(0,8,-12,.18,0xffe0a0,1.4);thaw(4,9,-2.6,1.6,.35,E(.25,.7),0);thaw(15,17,2.5,.4,-.4,E(.4,.85),1);thaw(16,3,-.1,-3.4,0,E(.1,.5),2);thaw(6,5,-3.4,-6,.2,E(.3,.8),3);thaw(8,10,3.3,-6.4,-.2,E(.5,.95),4);let d=dt*4;nell(.1,-1.5+d,0,'laugh',{pose:addP(go(NE,'run',d),{N:[-.2,.7*sin(dt*3),0],A0:[1.2,1],A1:[1.2,1]})});motes(0,4,1,6,0xffe2a0,1,.6);C(3-5*u,4.8,16,0,3.2,-.5,12.6-1.8*u,.02)},
+// 42 the end of the sneeze
+()=>{town();put(basin,0,0,0);let a=.62,sn=dt-a*span(),L=lerp(6,-1.2,E(.05,.4)),b=u<a
+ let p=A(BELL,0,-.3,.12,sn>.5?'smile':b&&u>.3?'worry':'cry',{y:1.2,blink:u<.3||(sn>-.1&&sn<.45),lip:b&&u>.4?4:0,pose:act({...framePose(1.5,.6,-.05),A0:[-.9,.5,0,.2],A1:[-.8,.5,0,.2],F0:[-.7,0,.5],F1:[.7,0,-.5]},[.3,{...framePose(1.8,-.2,-.2),A0:[1.7,.3,.7,1.8],A1:[1.7,.6,.5,1.6]}],[.45,{S:[-.6,0,0],N:[-.6,0,.1],U:[.3,.3]}],[a,{...framePose(1.4,1,.2),A0:[-1,.6,0,.1],A1:[-1,.6,0,.1]},2.4],[.85,{...framePose(1.92,-.05,0),A0:[.2,.2],A1:[2.6,.3,0,.4]}])});stone(BELL,L);heat(BELL,u<.42?1.3:0)
+ let h=p.head.localToWorld(V(0,-.35,.75)),f=max(0,sn);if(sn>0&&sn<.55)jets([[h.x,h.y,h.z,-2,3,10,.35,1.2],[h.x,h.y,h.z,2,3,10,.35,1.2]]);if(sn>0)wave(h.x,h.y,h.z+1,f*1.8,6);hit(a*span(),1.1)
+ ;[[12,-2.9,2.6,1],[13,2.9,2.5,-1]].forEach(([id,x,z,j],n)=>{let k=clamp(f/.75);A(id,x-j*2.2*k,z+2.2*k,j*.9+PI*.5*j*0,sn>0?'shock':'laugh',{y:2.4*4*k*(1-k)*.8,air:k>0&&k<1,gz:j*TAU*k*.98,pose:k>0&&k<1?over(full(toss),flail(t,id)):addP(full(framePose(1.85,.1,-.15)),{H:[0,-.1*abs(sin(t*8+n)),0]})})})
+ track(0,.6,12.2-1.6*u+1.5*E(a,a+.1),.1-.15*u,3.7,2.4,.02,11)},
+// 43 you don't have to keep running
+()=>{town('sunset');let k=E(.42,.62),x0=.75;put(stool,-1.35,0,.6,0,0,0,.92);let d=min(dt,.95)*4;mum('smile',{x:1.45,z:0,yaw:-.35,lvl:-9,free:true,still:false,blink:undefined,pose:{...framePose(1.93,.04,.12),N:[.12,-.35,.1],A0:[.7,.25,.1,.4]}})
+ let z=lerp(-3.4,.95,clamp(d/3.8)),p=nell(-1.35,k>0?.95:z,.1+.2*k,u>.6?'smile':'worry',{y:k>0?.42*k+.4*sin(PI*k):0,air:k>0,sit:k>.5?[1.45,1.45]:undefined,knee:[1.4,1.4],pose:k>0?mix(standP,full({...framePose(1.95,-.05,-.05),N:[-.08,.35,.12],A0:[.6,.12,.3,.6]}),k):addP(go(NE,'run',d*1.15),{N:[0,.3,0]})});if(k>.6)joinHands(p,cast[MU],.12,2.6,.75);motes(0,3,1,5,0xffe2a0,.8);A(GD,-3.4,-4.2,.5,'smile',{sit:false,pose:addP(full(framePose(1.85,-.05,-.1)),{A1:[2.4+.3*sin(t*7),.4,0,.3]})});track(0,.4,9.8-1.1*u,.1-.2*u,3.1,2.5)},
+// 44 someone who'll stop for you
+()=>{town('sunset');let m=mum('smile',{lvl:-9,still:false,blink:undefined,pose:addP(mumP,{S:[0,.03*sin(t*1.5),.05*sin(t*1.5)]})});carried('smile',-9,{m,blink:u>.45?true:undefined,add:{N:[0,.15,.08*E(.3,.6)]}});let q=E(.25,.6),stop=(id,x,z0,z1,yaw)=>{let D=(z1-z0)*q;A(id,x,z0+D,yaw*E(.6,.75),q>.9?'smile':'worry',{pose:mix(go(id,'jog',D),full({...framePose(1.93,.03,.05),N:[.05,0,.14]}),E(.55,.68))})};stop(17,-3.3,-9,-1.2,1.0);stop(15,3.3,-10,-1.8,-1.0);stop(BELL,-2.2,-14,-4.4,.4);stone(BELL,-9);stop(6,2.3,-13,-4.6,-.4);motes(0,4,1,5,0xffd9a0,1,.7);ray(0,5,-6,.16*E(.2,.7),0xffd090,1.3);BL(0xffd2a0,12,[0,6,7]);C(.6-1.2*u,4.5-.8*u,13,0,3.75-.2*u,.6,5.6+4.6*E(.1,.95))},

@@ -1,0 +1,43 @@
+1
+00:00:00,000 --> 00:00:01,620
+Your AI says it finished the
+
+2
+00:00:01,620 --> 00:00:03,780
+job. A success message
+
+3
+00:00:03,780 --> 00:00:05,580
+is not a successful build.
+
+4
+00:00:06,560 --> 00:00:08,060
+Run the build, the tests, and
+
+5
+00:00:08,060 --> 00:00:08,820
+the regression checks.
+
+6
+00:00:09,860 --> 00:00:11,800
+One failed check means the job
+
+7
+00:00:11,800 --> 00:00:12,500
+is not done.
+
+8
+00:00:13,420 --> 00:00:14,840
+Fix the failure and run the
+
+9
+00:00:14,840 --> 00:00:15,380
+checks again.
+
+10
+00:00:16,280 --> 00:00:17,940
+That is the difference between output
+
+11
+00:00:17,940 --> 00:00:18,720
+and progress.

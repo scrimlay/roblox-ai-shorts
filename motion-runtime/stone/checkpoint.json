@@ -1,0 +1,51 @@
+{
+ "objective": "Finish 013 Stop Moving Turn To Stone for the owner to upload",
+ "kind": "general",
+ "criteria": [
+  {
+   "name": "packaged, decodes, speech scored",
+   "met": true,
+   "evidence": [
+    "score.log",
+    "decode.log",
+    "loud.log"
+   ]
+  },
+  {
+   "name": "no sudden head snaps",
+   "met": false,
+   "evidence": [
+    "jumps.log"
+   ]
+  }
+ ],
+ "iteration": 1,
+ "max_iterations": 3,
+ "modified_files": [],
+ "evidence": {
+  "build": {
+   "status": "pass",
+   "files": [
+    "final.mp4"
+   ]
+  },
+  "tests": {
+   "status": "fail",
+   "files": [
+    "jumps.log"
+   ]
+  },
+  "regression": {
+   "status": "pass",
+   "files": [
+    "../nye/old-videos.log"
+   ]
+  }
+ },
+ "outstanding_defects": [
+  "40 one-frame jumps; same rig.js talk code as the 014 fault. Causes not inspected frame by frame.",
+  "Speech check did not hear \"You were so ill that night\"; not listened to."
+ ],
+ "blocker": null,
+ "next_action": "With owner OK: port talkV and softer hit() from nye, re-render, repackage"
+}

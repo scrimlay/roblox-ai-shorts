@@ -1,0 +1,1 @@
+Original fiction and scenes. Studio R6 body measurements/colors saved rigs.json, custom Three.js render, generated image cover and Sound stock voice, original synthetic FX. No music. Listened through, inspected 23 scenes and cover sampled, checked captions and full decode headless. Stylized posing, no phoneme lip sync. Compare retention at family question after posting.

@@ -1,0 +1,67 @@
+{
+ "objective": "Finish and package 014 New Year video for the owner to upload",
+ "kind": "general",
+ "criteria": [
+  {
+   "name": "41 beats, 3730 frames at 1080x1920",
+   "met": true,
+   "evidence": [
+    "final-streams.log",
+    "review-final.jpg"
+   ]
+  },
+  {
+   "name": "head snaps fixed, motion strips checked",
+   "met": true,
+   "evidence": [
+    "jumps.log",
+    "motion.jpg"
+   ]
+  },
+  {
+   "name": "speech matches script, sound in range",
+   "met": true,
+   "evidence": [
+    "score.log",
+    "final-loudness.log"
+   ]
+  }
+ ],
+ "iteration": 2,
+ "max_iterations": 3,
+ "modified_files": [
+  "_s.js",
+  "_nye.js",
+  "rig.js",
+  "_head.js",
+  "sound45.py",
+  "captions.py"
+ ],
+ "evidence": {
+  "build": {
+   "status": "pass",
+   "files": [
+    "final.mp4",
+    "final-streams.log"
+   ]
+  },
+  "tests": {
+   "status": "pass",
+   "files": [
+    "score.log",
+    "decode-final.log",
+    "final-loudness.log",
+    "jumps.log"
+   ]
+  },
+  "regression": {
+   "status": "pass",
+   "files": [
+    "old-videos.log"
+   ]
+  }
+ },
+ "outstanding_defects": [],
+ "blocker": null,
+ "next_action": "Owner uploads"
+}

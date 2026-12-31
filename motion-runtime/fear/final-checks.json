@@ -1,0 +1,65 @@
+{
+  "sha256": "14b2d050a2b8998d7695c4f4a8f3587c24477ee087d06d6d5ef6dbf68cfafe91",
+  "streams": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1080,
+        "height": 1920,
+        "pix_fmt": "yuv420p",
+        "color_space": "bt709",
+        "avg_frame_rate": "30/1",
+        "duration": "147.600000",
+        "nb_frames": "4428",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "codec_name": "aac",
+        "sample_rate": "48000",
+        "channels": 2,
+        "avg_frame_rate": "0/0",
+        "duration": "147.600000",
+        "nb_frames": "6920"
+      }
+    ],
+    "format": {
+      "duration": "147.600000",
+      "size": "201145053"
+    }
+  },
+  "images": {
+    "thumb.jpg": [
+      [
+        1080,
+        1920
+      ],
+      619034
+    ],
+    "review-final.jpg": [
+      [
+        1760,
+        1420
+      ],
+      1451359
+    ],
+    "review-motion.jpg": [
+      [
+        1600,
+        2492
+      ],
+      2095248
+    ]
+  },
+  "source_hashes_matched": 60,
+  "retained_frames": 4428,
+  "decoded_frames": 4428,
+  "integrated_LUFS": -13.5,
+  "peak_dBTP": -1.7,
+  "LRA": 2.2,
+  "word_match": 0.9781021897810219,
+  "review": "Headless GPU render. Visual inspection of both sampled grids, thumbnail, and targeted proof frames."
+}

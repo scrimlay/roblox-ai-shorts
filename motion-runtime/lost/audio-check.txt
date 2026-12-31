@@ -1,0 +1,1 @@
+424 script words, 422 heard by Whisper in the final mix, ratio .976. af_heart regenerated line 1 equals echo/voice/voice-01.wav (r=1.0). -13.5 LUFS, peak -1.8 dBTP. Full decode clean.

@@ -1,0 +1,30 @@
+Fix and upgrade my existing Roblox-style animation. Keep the story, timing, dialogue and shot order the same. Only improve the visuals as described below.
+
+ROBLOX CHARACTERS
+
+- The heads are wrong: they are square boxes. Replace them with the classic Roblox head shape: a short, upright cylinder with smoothly rounded top and bottom edges.
+- Keep the face flat on the front of the head, like a classic Roblox face decal.
+- Keep the rest of the body in classic blocky Roblox proportions: block torso, arms and legs.
+- Fit hair, hats and accessories to the new head shape, with no gaps or clipping.
+- Apply this to every human character in every shot.
+
+DUCK, MONSTERS AND OTHER CREATURES
+
+- These must NOT look like Roblox characters: no blocky bodies, cylinder heads or Roblox faces.
+- Make them proper 3D models with organic shapes, smooth geometry and natural anatomy.
+- Duck: rounded body, curved neck, shaped beak, wings, webbed feet and feather detail.
+- Monsters: unique silhouettes, detailed skin or fur, expressive eyes, and a real sense of scale and weight.
+- Give each creature movement that suits its own body, not the Roblox walk cycle.
+
+HOUSES AND ENVIRONMENT
+
+- Make everything more beautiful and detailed, with no plain boxes or flat empty ground.
+- Houses: detailed roofs, window frames, doors, porches, chimneys, trims and warm light inside.
+- Surroundings: varied trees, grass, bushes, flowers, paths, fences, street lamps, props, distant hills and layered clouds.
+- Use quality materials and textures, soft shadows, ambient occlusion, atmospheric fog and cinematic lighting.
+- Keep one consistent color palette and art style across all shots.
+
+CAMERA
+
+- Use cinematic angles: wide establishing shots, low angles to make monsters feel huge, over-the-shoulder shots, and close-ups for reactions.
+- Use smooth, motivated movement.

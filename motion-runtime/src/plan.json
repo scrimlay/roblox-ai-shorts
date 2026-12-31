@@ -1,0 +1,84 @@
+{
+  "title": "Your AI said done. Did it actually work?",
+  "cover": "AI SAID\nDONE.\nBUT DID IT?",
+  "cover_tag": "THE MISSING TEST",
+  "series": "BUILD BETTER",
+  "beats": [
+    {
+      "headline": "AI said DONE.",
+      "narration": "Your AI says it finished the job.",
+      "rows": [
+        "Worker: COMPLETE",
+        "New code: saved",
+        "Tests: unknown"
+      ],
+      "accent": "green",
+      "audio": "voices/beat-0.wav",
+      "frames": 80,
+      "start": 0
+    },
+    {
+      "headline": "But here’s the catch.",
+      "narration": "A success message is not a successful build.",
+      "rows": [
+        "Status report: looks great",
+        "Actual checks: not run"
+      ],
+      "accent": "red",
+      "audio": "voices/beat-1.wav",
+      "frames": 106,
+      "start": 80
+    },
+    {
+      "headline": "Test the claim.",
+      "narration": "Run the build, the tests, and the regression checks.",
+      "rows": [
+        "Build      PASS",
+        "Tests      PASS",
+        "Regression FAILED"
+      ],
+      "accent": "red",
+      "audio": "voices/beat-2.wav",
+      "frames": 104,
+      "start": 186
+    },
+    {
+      "headline": "Don't trust the green tick.",
+      "narration": "One failed check means the job is not done.",
+      "rows": [
+        "Worker claim: COMPLETE",
+        "Actual result: INCOMPLETE"
+      ],
+      "accent": "amber",
+      "audio": "voices/beat-3.wav",
+      "frames": 105,
+      "start": 290
+    },
+    {
+      "headline": "Fix. Verify. Repeat.",
+      "narration": "Fix the failure and run the checks again.",
+      "rows": [
+        "Build       PASS",
+        "Tests       PASS",
+        "Regression PASS"
+      ],
+      "accent": "green",
+      "audio": "voices/beat-4.wav",
+      "frames": 88,
+      "start": 395
+    },
+    {
+      "headline": "Proof beats promises.",
+      "narration": "That is the difference between output and progress.",
+      "rows": [
+        "Code + tests + evidence",
+        "Result: VERIFIED"
+      ],
+      "accent": "blue",
+      "audio": "voices/beat-5.wav",
+      "frames": 103,
+      "start": 483
+    }
+  ],
+  "totalFrames": 586
+}

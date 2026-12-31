@@ -1,0 +1,6 @@
+ffmpeg -v error -y -framerate 24 -i frames/%04d.jpg -i cover.png -i voice.wav -i fx.wav -filter_complex "[0:v]scale=1080:1920,eq=contrast=1.09:saturation=1.22,split=2[base][bl];[bl]scale=270:480,gblur=sigma=6,scale=1080:1920[light];[base][light]blend=all_mode=screen:all_opacity=0.12,ass=story.ass[film];[1:v]scale=1080:1920[art];[film][art]overlay=enable='gte(t,59.67)'[v];[2:a]acompressor=threshold=0.12:ratio=2.5:attack=10:release=180:makeup=1.4[vo];[vo][3:a]amix=inputs=2:normalize=0,loudnorm=I=-15:TP=-1.8:LRA=9[a]" -map "[v]" -map "[a]" -ar 48000 -c:v libx264 -threads 8 -preset veryfast -crf 16 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart Heart.mp4
+if($LASTEXITCODE){exit 1}
+ffprobe -v error -show_entries stream=codec_name,width,height,duration,r_frame_rate Heart.mp4 | Tee-Object probe.txt
+ffmpeg -v error -xerror -y -i Heart.mp4 -vf "select='eq(n,0)+eq(n,82)+eq(n,137)+eq(n,198)+eq(n,289)+eq(n,374)+eq(n,456)+eq(n,495)+eq(n,550)+eq(n,619)+eq(n,709)+eq(n,755)+eq(n,814)+eq(n,872)+eq(n,954)+eq(n,1020)+eq(n,1057)+eq(n,1099)+eq(n,1132)+eq(n,1200)+eq(n,1279)+eq(n,1350)+eq(n,1416)+eq(n,1438)',scale=144:256,tile=6x4" -frames:v 1 check.jpg -ar 16000 -ac 1 -b:a 32k final.mp3
+ffmpeg -hide_banner -i Heart.mp4 -vn -af ebur128=peak=true -f null - 2> loud.txt
+Get-Content loud.txt -Tail 15

@@ -1,0 +1,85 @@
+{
+  "kind": "general",
+  "objective": "Deliver and verify the revised 012 final film, retained frames, thumbnail and review grids locally.",
+  "criteria": [
+    {
+      "name": "Finish the 4428-frame film in three ranges and keep all frames",
+      "met": true,
+      "evidence": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\final.mp4",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\finalframes\\0000.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\finalframes\\4427.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\final-streams.log"
+      ]
+    },
+    {
+      "name": "Fully decode both streams and check loudness, words and thumbnail",
+      "met": true,
+      "evidence": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\decode-final.log",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\final-loudness.log",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\score.log",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\thumb.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\final-checks.json"
+      ]
+    },
+    {
+      "name": "Check locked assets, both delivery grids and revised shot samples",
+      "met": true,
+      "evidence": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\originals.json",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-final.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-motion.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof\\zip-lids.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\BUILD-NOTES.md"
+      ]
+    }
+  ],
+  "iteration": 4,
+  "max_iterations": 5,
+  "modified_files": [
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\people.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\parts.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\monsters.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\wsets.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\shots.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\cover.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\thumb.py",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-final.py",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\BUILD-NOTES.md"
+  ],
+  "evidence": {
+    "build": {
+      "status": "pass",
+      "files": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\final.mp4",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\finalframes\\0000.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\finalframes\\4427.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\final-streams.log"
+      ]
+    },
+    "tests": {
+      "status": "pass",
+      "files": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\decode-final.log",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\final-loudness.log",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\score.log",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\thumb.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\final-checks.json"
+      ]
+    },
+    "regression": {
+      "status": "pass",
+      "files": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\originals.json",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-final.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-motion.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof\\zip-lids.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\BUILD-NOTES.md"
+      ]
+    }
+  },
+  "outstanding_defects": [],
+  "blocker": null,
+  "next_action": "Claude reviews final.mp4, review-final.jpg, review-motion.jpg and thumb.jpg."
+}

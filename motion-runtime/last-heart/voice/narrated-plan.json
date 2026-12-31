@@ -1,0 +1,76 @@
+{
+  "beats": [
+    {
+      "narration": "In my town, everybody gets three lives. My little brother was born with one.",
+      "audio": "voice-01.wav"
+    },
+    {
+      "narration": "So Mom made me promise I'd never let him cross the street alone.",
+      "audio": "voice-02.wav"
+    },
+    {
+      "narration": "Which was easy, until yesterday.",
+      "audio": "voice-03.wav"
+    },
+    {
+      "narration": "His ball rolled into the road. I heard a horn.",
+      "audio": "voice-04.wav"
+    },
+    {
+      "narration": "I shoved him onto the sidewalk, and everything went black.",
+      "audio": "voice-05.wav"
+    },
+    {
+      "narration": "When I woke up, I checked my hearts. Two left.",
+      "audio": "voice-06.wav"
+    },
+    {
+      "narration": "Then I looked at my brother. He had two, too.",
+      "audio": "voice-07.wav"
+    },
+    {
+      "narration": "Wait. Did I just give him one of mine?",
+      "audio": "voice-08.wav"
+    },
+    {
+      "narration": "That night, I caught him standing on the roof.",
+      "audio": "voice-09.wav"
+    },
+    {
+      "narration": "He said, \"I know how to give it back.\"",
+      "audio": "voice-10.wav"
+    },
+    {
+      "narration": "I ran upstairs. He was already in the air.",
+      "audio": "voice-11.wav"
+    },
+    {
+      "narration": "I caught him, and we both hit the ground.",
+      "audio": "voice-12.wav"
+    },
+    {
+      "narration": "I opened my eyes. He had three hearts.",
+      "audio": "voice-13.wav"
+    },
+    {
+      "narration": "I had one.",
+      "audio": "voice-14.wav"
+    },
+    {
+      "narration": "Then Mom came running out in her pajamas.",
+      "audio": "voice-15.wav"
+    },
+    {
+      "narration": "For the first time, I noticed the number above her head.",
+      "audio": "voice-16.wav"
+    },
+    {
+      "narration": "Zero.",
+      "audio": "voice-17.wav"
+    },
+    {
+      "narration": "Mom smiled. \"Who do you think gave you your first three?\"",
+      "audio": "voice-18.wav"
+    }
+  ]
+}

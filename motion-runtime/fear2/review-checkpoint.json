@@ -1,0 +1,86 @@
+{
+  "kind": "general",
+  "objective": "Build the 55-beat review version of Nothing Behind Dad, excluding full-size render and publication",
+  "criteria": [
+    {
+      "name": "Deliver the requested 55-frame grid, mix and captions",
+      "met": true,
+      "evidence": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof\\ALL.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\story.ass",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\story.srt",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\master.wav"
+      ]
+    },
+    {
+      "name": "Review W360 proofs and check caption and audio timings",
+      "met": true,
+      "evidence": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-checks.json",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof\\finish-check.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\audio-check.log"
+      ]
+    },
+    {
+      "name": "Preserve voice and timing and verify frame poses in reverse order",
+      "met": true,
+      "evidence": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\originals.json",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof\\compare.json",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-checks.json"
+      ]
+    }
+  ],
+  "iteration": 3,
+  "max_iterations": 5,
+  "modified_files": [
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\start.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\people.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\base.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\town.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\gsets.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\parts.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\wsets.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\monsters.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\shots.js",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\run.cjs",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\sound.py",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\captions.py",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\verify.py",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\finish.ps1",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof.sh",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof.cjs",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\tile.py",
+    "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\BUILD-NOTES.md"
+  ],
+  "evidence": {
+    "build": {
+      "status": "pass",
+      "files": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof\\ALL.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\story.ass",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\story.srt",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\master.wav"
+      ]
+    },
+    "tests": {
+      "status": "pass",
+      "files": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-checks.json",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof\\finish-check.jpg",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\audio-check.log"
+      ]
+    },
+    "regression": {
+      "status": "pass",
+      "files": [
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\originals.json",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\proof\\compare.json",
+        "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\review-checks.json"
+      ]
+    }
+  },
+  "outstanding_defects": [],
+  "blocker": null,
+  "next_action": "Claude reviews the proof and handles final render. See BUILD-NOTES.md for limits of verification."
+}

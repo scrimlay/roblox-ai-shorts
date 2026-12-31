@@ -1,0 +1,21 @@
+# Lessons from the videos
+
+- For story Shorts, audition a panic line before rendering a batch. Pitch and speed controls alone give limited acting range.
+- For character closeups, position subtitles by dialogue cue and verify both sides of the cut. A shared timestamp can move two captions.
+- YouTube Studio can publish existing drafts even when Brave blocks new uploads. Verify file access separately and record publication by video ID.
+- Use shared local-video-review for timestamped samples and motion metrics. Inspect fast reveals at 12 fps and listen separately before judging music.
+- Shorts review - Verify slider units at a loop boundary. Record approximate progress and distinguish observed poses from inferred motion between screenshots.
+- For animated Shorts review a frame from each narration beat before rendering. Remove set props crossing the actors and verify mirrored gestures from the final camera.
+- 2026-12-30. For anthology shorts check hand contact and the reaction immediately after with one-second filmstrips. A montage alone misses gaps.
+- For Shorts, confirm exact track availability before rendering. Compare reference blocking to rough poses before changing shaders. Distinguish viewing notes from saved screenshots.
+- Shorts staging: repeat a location with changed occupancy and viewing distance to communicate loss. Check physical effort in profile with both contact points visible.
+- Shorts 2026-12-30. Check close-up eyes, profile bangs and rear hair coverage before rendering. A pose grid hid rear scalp gaps. Check audio tail before trimming to exact runtime.
+- Shorts 2026-12-30. Drive a shared cape from both arm endpoints after posing. Use 8 samples across each action to catch missed contact. Adjust focus for crowd close-ups separately.
+- Shorts 2026-12-30. Use world-space grip targets and check the entire sequence. A joint anchor check only proves endpoint alignment, inspect surface clipping separately.
+- Shorts 2026-12-30. Check the line of sight from the final camera during contact. A foreground arm hid the duck even when the poses lined up. Listen through the encoded effects too. Loudness checks missed two noisy glass hits.
+- 2026-12-31 Block-character video: run a clip checker (motion-runtime/lost/check.cjs) over the whole film before rendering; it finds limbs, hats and props phasing through bodies in seconds. Reuse rigs and start each video in a new chat, since long chats cost most of the usage.
+- 2026-12-31 Shorts: cap every SRT and ASS cue at the next rounded start. Update the Three.js camera world matrix before unprojecting doorway props, or random-access proofs differ from sequential renders. Check body intersections again after pose edits.
+- 2026-12-31 Shorts: check continuity against the story rule on the final contact sheet, not only shot by shot. Per-shot proofs looked fine while a "permanent" change vanished from the ending.
+- 2026-12-31 Character video: judge movement from strips of every 5th frame, never from stills. Good stills hid stiff, one-block limbs. Move an actor by exactly its stride length per cycle or the feet slide.
+- 2026-12-31 Shorts: check peak on the encoded MP4, not the WAV; AAC raised a -2.6 dB master to +0.1. Render only 9 sampled frames per changed shot to review fixes in seconds.
+- 2026-12-31 Character video: run a frame-difference check (motion-runtime/nye/jumps.py) before packaging. It found 2-frame head snaps that sheets missed: mouth-shape numbers were driving head movement as loudness.

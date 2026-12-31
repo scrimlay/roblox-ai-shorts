@@ -1,0 +1,1 @@
+24 samples at 12 fps. Offset for motion.txt 36.0

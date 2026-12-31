@@ -1,0 +1,1 @@
+Headless GPU render. Inspected 23 draft beats and 36 final frames. Corrected battery visibility, gold heart, transfer height and caption overlaps. Reviewed ASR plus three mix excerpts. Stylized contacts, crowded hug, no music. Original Porch Light preserved.

@@ -1,0 +1,51 @@
+{
+  "title": "The Boy With Power Zero",
+  "series": "12: THE AWAKENING",
+  "beats": [
+    {
+      "headline": "My power was ZERO",
+      "narration": "On my twelfth birthday, I got the one power everybody feared. Zero.",
+      "audio": "voice-01.wav"
+    },
+    {
+      "headline": "The ceremony",
+      "narration": "In our city, a crystal reveals your superpower when you turn twelve. Everyone gets one.",
+      "audio": "voice-02.wav"
+    },
+    {
+      "headline": "Everyone but me",
+      "narration": "Kai got lightning. Nova could fly. Then it was my turn.",
+      "audio": "voice-03.wav"
+    },
+    {
+      "headline": "Nobody wanted me",
+      "narration": "The crystal went black. The whole class laughed. Even the teacher told me to stand aside.",
+      "audio": "voice-04.wav"
+    },
+    {
+      "headline": "Grandpa's secret",
+      "narration": "That night, Grandpa unlocked a door underneath his workshop. I'd never seen it before.",
+      "audio": "voice-05.wav"
+    },
+    {
+      "headline": "The truth",
+      "narration": "Your gift isn't missing, he whispered. The crystal is afraid of it.",
+      "audio": "voice-06.wav"
+    },
+    {
+      "headline": "The source",
+      "narration": "He handed me a cracked stone. The second I touched it, every power in the city shut off.",
+      "audio": "voice-07.wav"
+    },
+    {
+      "headline": "Zero is the source",
+      "narration": "Zero doesn't mean powerless. It means you can control the source of every other gift.",
+      "audio": "voice-08.wav"
+    },
+    {
+      "headline": "They found me",
+      "narration": "Then the stone flashed red. Source found. Grandpa? Why are there soldiers outside?",
+      "audio": "voice-09.wav"
+    }
+  ]
+}

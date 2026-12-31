@@ -1,0 +1,15 @@
+const fs=require('fs'),pp=require('../part2/node_modules/puppeteer-core'),http=require('http'),path=require('path')
+const server=http.createServer((req,res)=>{
+if(req.url=='/'){res.end('<script type=importmap>{"imports":{"three":"/three.module.js"}}</script><script type=module src="/film.js"></script>');return}
+let f=path.basename(req.url);if(f.startsWith('three.'))f='../../node_modules/three/build/'+f;if(f=='RoundedBoxGeometry.js')f='../../node_modules/three/examples/jsm/geometries/'+f
+res.setHeader("Content-Type","text/javascript");res.end(fs.existsSync(f)?fs.readFileSync(f):'')
+}).listen(0,'127.0.0.1',async()=>{
+let b=await pp.launch({executablePath:'C:/Program Files/Google/Chrome/Application/chrome.exe',headless:true,args:['--enable-gpu','--ignore-gpu-blocklist','--use-angle=d3d11']})
+try{let page=await b.newPage();page.on('pageerror',e=>console.log(e));page.on('console',x=>console.log(x.text().slice(0,130)))
+await page.goto('http://127.0.0.1:'+server.address().port);await page.waitForFunction('window.frame',{timeout:6000})
+let all=process.argv[2],dir=all?'frames':'test';fs.mkdirSync(dir,{recursive:true})
+for(let i of all?Array.from({length:960},(_,k)=>k):[0,2,3,6,8,9,11,13,14,16,17,19,21,22,24,26,28,30,31,35,38,39].map(x=>24*x)){
+let j=await page.evaluate(t=>frame(t),i/24);fs.writeFileSync(dir+'/'+String(i).padStart(4,'0')+'.jpg',Buffer.from(j.split(',')[1],'base64'));if(i%240==0)console.log(i,new Date())}
+}finally{await b.close();server.close()}
+})
+

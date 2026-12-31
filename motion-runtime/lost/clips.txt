@@ -1,0 +1,26 @@
+ANGLE (NVIDIA, NVIDIA GeForce RTX 3060 Ti (0x00002489) Direct3D11 vs_5_0 ps_5_0, D3D11)
+4 0.hat in 0.arm1 0.13@0.86x7 | 8.torso in furniture 0.1@0.95x1
+5 item in 0.arm1 0.12@0.67x1
+7 1.arm0 in 1.torso 0.16@0.03x16 | 1.arm1 in 1.torso 0.16@0.03x16
+11 1.beard in 1.torso 0.13@0.87x5 | 1.beard in 1.arm0 0.12@0.87x4
+12 poster in 0.torso 0.21@0.63x1 | 0.arm1 in 0.torso 0.17@0.68x8 | poster in 0.head 0.1@0.63x1
+16 0.hat in 0.arm0 0.27@0.52x10 | 0.arm0 in 0.torso 0.18@0.62x7
+18 0.arm0 in furniture 0.17@0.54x12 | 1.beard in 1.torso 0.16@0.78x10 | 1.beard in 1.arm0 0.12@0.94x3
+19 1.arm1 in 1.torso 0.18@0.48x11 | 1.beard in 1.arm0 0.14@0.02x11 | 1.beard in 1.torso 0.13@0.11x11
+32 1.beard in 1.torso 0.14@0.15x9 | 1.beard in 1.arm0 0.11@0.21x2
+33 1.arm0 in 1.torso 0.16@0.58x9 | 0.arm1 in 0.torso 0.12@0.25x9
+34 1.arm1 in 1.torso 0.12@0.07x5
+39 1.beard in 1.torso 0.12@0.73x4 | 1.beard in 1.arm0 0.1@0.73x3
+45 0.hat in 0.arm1 0.2@0.85x4 | 0.arm0 in 0.torso 0.17@0.15x4 | 0.hat in 0.arm0 0.17@0.03x2 | 0.arm1 in 0.torso 0.16@0.61x6 | 0.arm1 in furniture 0.12@0.15x2 | 0.arm0 in furniture 0.1@0.5x1
+46 0.hat in 0.arm0 0.14@0.21x5 | 0.arm1 in 0.torso 0.14@0.7x5
+47 0.hat in 0.arm0 0.16@0.33x5 | 0.arm1 in 0.torso 0.13@0.62x6
+48 0.hat in 0.arm0 0.15@0.58x4 | 0.arm1 in 0.torso 0.14@0.41x6
+49 0.arm1 in 0.torso 0.15@0.56x6 | 0.hat in 0.arm0 0.14@0.12x4
+50 0.hat in 0.arm0 0.16@0.16x10 | 0.arm1 in 0.torso 0.15@0.38x9
+51 0.hat in 0.arm0 0.16@0.04x4 | 0.arm1 in 0.torso 0.14@0.04x3
+52 0.arm0 in 0.torso 0.12@0.31x14 | 0.arm1 in 0.torso 0.12@0.23x14
+53 0.arm0 in 0.torso 0.11@0.52x7 | 0.arm1 in 0.torso 0.11@0.52x7
+55 0.arm1 in 2.arm0 0.21@0.26x13 | 2.torso in 0.arm1 0.16@0.26x1 | 0.arm1 in 2.torso 0.12@0.26x1 | 2.tail in 2.leg0 0.12@0.32x3 | 2.arm0 in 2.torso 0.11@0.14x1 | 2.arm1 in 2.torso 0.11@0.14x1 | 2.tail in 2.leg1 0.11@0.86x5
+58 0.arm1 in 0.torso 0.14@0.28x3
+59 hatFree in 1.arm1 0.19@0.51x2
+60 item in 1.arm0 0.25@0.97x1

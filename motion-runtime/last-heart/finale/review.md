@@ -1,0 +1,1 @@
+Reviewed 17 test frames and 36 export samples. Removed table from hug, widened reflection view. Script captions aligned to base Whisper with correction at got to hold us. Listened at 41-45s only. Preview excludes music. Prior movie untouched.

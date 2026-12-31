@@ -1,0 +1,72 @@
+{
+  "objective": "009 Count The Doors local review package",
+  "kind": "general",
+  "criteria": [
+    {
+      "met": true,
+      "name": "build",
+      "evidence": [
+        "finalrender.log",
+        "audit.log"
+      ]
+    },
+    {
+      "met": true,
+      "name": "tests",
+      "evidence": [
+        "score.log",
+        "audit.log",
+        "delivery.jpg",
+        "proof-final.jpg"
+      ]
+    },
+    {
+      "met": true,
+      "name": "regression",
+      "evidence": [
+        "regression.log"
+      ]
+    }
+  ],
+  "iteration": 2,
+  "max_iterations": 4,
+  "modified_files": [
+    "story.mjs",
+    "sets.js",
+    "people.js",
+    "shots.js",
+    "voice.mjs",
+    "captions.py",
+    "sound.py",
+    "final.mp4",
+    "metadata.txt",
+    "story.srt"
+  ],
+  "evidence": {
+    "build": {
+      "status": "pass",
+      "files": [
+        "finalrender.log",
+        "audit.log"
+      ]
+    },
+    "tests": {
+      "status": "pass",
+      "files": [
+        "score.log",
+        "audit.log",
+        "delivery.jpg",
+        "proof-final.jpg"
+      ]
+    },
+    "regression": {
+      "status": "pass",
+      "files": [
+        "regression.log"
+      ]
+    }
+  },
+  "outstanding_defects": [],
+  "blocker": null,
+  "next_action": "Owner watches private local export"
+}

@@ -1,0 +1,97 @@
+{
+  "objective": "Two Blinks, original 150-second vertical short with rounded R6 faces, distinct costumes and dramatic staged interaction",
+  "kind": "general",
+  "criteria": [
+    {
+      "name": "150s 9:16 full decode with audio",
+      "met": true,
+      "evidence": [
+        "review.mp4",
+        "probe.json",
+        "full-decode.log"
+      ]
+    },
+    {
+      "name": "Inspect actual shots and contacts",
+      "met": true,
+      "evidence": [
+        "final0.jpg",
+        "final1.jpg",
+        "final2.jpg",
+        "final3.jpg",
+        "review.md",
+        "audit.json"
+      ]
+    },
+    {
+      "name": "Verify captions, mix, previous export",
+      "met": true,
+      "evidence": [
+        "regression.json",
+        "story.srt",
+        "story.ass",
+        "reference.jpg"
+      ]
+    }
+  ],
+  "iteration": 5,
+  "max_iterations": 10,
+  "modified_files": [
+    "start.js",
+    "cast.js",
+    "set.js",
+    "props.js",
+    "edit.js",
+    "plot.js",
+    "inset.js",
+    "driver.js",
+    "poster.js",
+    "run.cjs",
+    "build.ps1",
+    "encode.ps1",
+    "qa.py",
+    "sound.py",
+    "master.wav",
+    "captions.py",
+    "story.ass",
+    "story.srt",
+    "Cover.png",
+    "Cover-B.png",
+    "review.md",
+    "upload.txt"
+  ],
+  "evidence": {
+    "build": {
+      "status": "pass",
+      "files": [
+        "review.mp4",
+        "probe.json",
+        "full-decode.log"
+      ]
+    },
+    "tests": {
+      "status": "pass",
+      "files": [
+        "final0.jpg",
+        "final1.jpg",
+        "final2.jpg",
+        "final3.jpg",
+        "review.md",
+        "audit.json"
+      ]
+    },
+    "regression": {
+      "status": "pass",
+      "files": [
+        "regression.json",
+        "story.srt",
+        "story.ass",
+        "reference.jpg"
+      ]
+    }
+  },
+  "outstanding_defects": [],
+  "blocker": "",
+  "next_action": "User review of private movie. No publication.",
+  "artifact_sha256": "45eed79f6063c4291da7384bbc64ee1ad17731e19b2bc8b004a99e554c1c45a1"
+}

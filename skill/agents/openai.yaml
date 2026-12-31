@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short-Form Studio"
+  short_description: "Create tested, captioned vertical videos"
+  default_prompt: "Use $short-form-studio to produce an engaging, ready-to-review vertical video from my topic or footage."

@@ -1,0 +1,1 @@
+Sampled 18 frames including reveal, readable signs clear of captions. Listened through 40 seconds. Original simplified 3D animation, AI voice and cover, synthesized effects.

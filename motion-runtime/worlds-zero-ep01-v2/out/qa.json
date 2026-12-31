@@ -1,0 +1,15 @@
+{
+  "duration": 48.833008,
+  "video": [
+    [
+      720,
+      1280,
+      "24/1"
+    ]
+  ],
+  "audio": true,
+  "caption_method": "Whisper timed, script spelling corrected",
+  "words": 126,
+  "caption_cues": 41,
+  "preview_bytes": 2334374
+}

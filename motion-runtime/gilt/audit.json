@@ -1,0 +1,32 @@
+{
+  "sha256": "45eed79f6063c4291da7384bbc64ee1ad17731e19b2bc8b004a99e554c1c45a1",
+  "frames": 4500,
+  "seconds": 150,
+  "FFmpeg_alerts": [],
+  "frame_average_RGB_range": [
+    41.0,
+    222.41
+  ],
+  "smallest_delta": 0.199,
+  "minimum_contrast": 29.5,
+  "most_abrupt_transitions_sec": [
+    32.53,
+    90.2,
+    12.0,
+    104.47,
+    31.7,
+    87.73,
+    29.1,
+    2.8,
+    115.43,
+    62.53,
+    147.07,
+    64.53,
+    133.8,
+    8.27,
+    5.27,
+    66.37,
+    51.77,
+    80.43
+  ]
+}

@@ -1,0 +1,48 @@
+FIX AND MAKE THAT WAY:
+
+Create 3D characters in the style of the classic Roblox dummy (blocky R6/R15 rig). Follow these rules for every character:
+
+BODY MODEL
+
+- Match the proportions and construction of a Roblox dummy: rounded-block head, simple box torso, and blocky arms and legs.
+- Keep the geometry clean and low-poly with slightly beveled edges and smooth surfaces.
+- Do not add realistic anatomy, modeled fingers, or sculpted muscles.
+- Keep the same base body, scale, and proportions across all characters so they look like one consistent set.
+
+FACE
+
+- The face must be a flat 2D texture (decal) on the front of the head. Do not model 3D eyes, nose, or mouth.
+- Create a set of swappable 2D expressions: neutral, happy, laughing, sad, angry, surprised, scared, smug, blinking, and talking mouth shapes.
+- Use clean lines and bold, readable shapes so emotions are clear from a distance.
+
+CLOTHING
+
+- All clothes must be 2D textures wrapped directly onto the body, like classic Roblox shirts and pants. Do not use separate 3D clothing meshes.
+- Paint details such as folds, seams, pockets, buttons, zippers, and soft shading into the texture.
+- Align textures precisely across the torso, arms, and legs, with no stretching, visible seams, or misplaced parts.
+
+HAIR
+
+- Hair is the only part that must be fully 3D: a separate mesh with real volume and depth.
+- Use stylized, chunky strands with a clear silhouette, matching the Roblox look.
+- Fit the hair tightly to the head with no gaps, floating parts, or clipping into the face.
+- Give each character a distinct hairstyle, with subtle secondary motion when the character moves.
+
+ANIMATION
+
+- Keep movement recognizably Roblox-style: limbs stay rigid and rotate at the joints, without bending or deforming the mesh.
+- Make the characters feel alive with anticipation, follow-through, overlapping motion, smooth easing, and a sense of weight.
+- Include idle (breathing, small head turns, weight shifts, blinking), walk, run, jump, land, wave, and talking gestures.
+- Sync facial expression changes with body movement and emotion.
+- Avoid stiff, robotic, or perfectly symmetrical motion.
+- Loop repeating animations seamlessly, with no foot sliding.
+
+LIGHTING AND QUALITY
+
+- Use soft, bright lighting with gentle shadows and a vibrant, harmonious color palette.
+- Keep materials smooth and slightly matte, like plastic.
+- The final result must be polished and consistent, with no clipping, broken joints, texture errors, or flickering.
+
+STYLE SUMMARY
+
+Blocky Roblox dummy body + 2D face + 2D clothing textures + 3D hair + lively Roblox-style animation.

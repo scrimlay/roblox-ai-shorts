@@ -1,0 +1,3 @@
+const fs=require('fs'),L=JSON.parse(fs.readFileSync('_L.json'));fs.writeFileSync('_p2.js','0');
+const src=fs.readFileSync('run.cjs','utf8');let a=src.slice(0,src.indexOf('let [dir')),z=src.slice(src.indexOf('}finally'));
+fs.writeFileSync('_q.cjs',a+`let L=JSON.parse(fs.readFileSync('_L.json'));for(let [n,[i,u,t]] of L.entries()){try{let j=await page.evaluate(x=>window.frame(x),t);fs.writeFileSync('proof/s'+(n/12|0)+'-'+String(n%12).padStart(2,'0')+'.jpg',Buffer.from(j.split(',')[1],'base64'))}catch(e){console.log('beat',i,String(e.message).split('\\n').slice(0,2).join(' '))}}`+z);require('./_q.cjs')

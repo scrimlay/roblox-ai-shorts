@@ -1,0 +1,81 @@
+{
+  "fps": 24,
+  "width": 720,
+  "height": 1280,
+  "frames": 1172,
+  "duration": 48.833333333333336,
+  "timeline": [
+    {
+      "beat": 0,
+      "source": "voice-01.wav",
+      "duration": 4.875,
+      "frames": 121,
+      "startFrame": 0,
+      "seconds": 5.041666666666667
+    },
+    {
+      "beat": 1,
+      "source": "voice-02.wav",
+      "duration": 5.975,
+      "frames": 147,
+      "startFrame": 121,
+      "seconds": 6.125
+    },
+    {
+      "beat": 2,
+      "source": "voice-03.wav",
+      "duration": 3.775,
+      "frames": 94,
+      "startFrame": 268,
+      "seconds": 3.9166666666666665
+    },
+    {
+      "beat": 3,
+      "source": "voice-04.wav",
+      "duration": 5.675,
+      "frames": 140,
+      "startFrame": 362,
+      "seconds": 5.833333333333333
+    },
+    {
+      "beat": 4,
+      "source": "voice-05.wav",
+      "duration": 5.8,
+      "frames": 143,
+      "startFrame": 502,
+      "seconds": 5.958333333333333
+    },
+    {
+      "beat": 5,
+      "source": "voice-06.wav",
+      "duration": 4.4,
+      "frames": 109,
+      "startFrame": 645,
+      "seconds": 4.541666666666667
+    },
+    {
+      "beat": 6,
+      "source": "voice-07.wav",
+      "duration": 5.7,
+      "frames": 140,
+      "startFrame": 754,
+      "seconds": 5.833333333333333
+    },
+    {
+      "beat": 7,
+      "source": "voice-08.wav",
+      "duration": 5.725,
+      "frames": 141,
+      "startFrame": 894,
+      "seconds": 5.875
+    },
+    {
+      "beat": 8,
+      "source": "voice-09.wav",
+      "duration": 5.55,
+      "frames": 137,
+      "startFrame": 1035,
+      "seconds": 5.708333333333333
+    }
+  ]
+}

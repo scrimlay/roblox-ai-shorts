@@ -1,0 +1,1 @@
+Visual preview only. Inspected 30 shot montage, three paired frames and 73s ankle sequence. Same underlying rigs and several shared poses. Music removed, voice and effects retained. No song supplied. No real-time screening.

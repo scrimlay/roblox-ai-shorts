@@ -1,0 +1,1 @@
+S[0]=()=>{val('storm',.8);mini.position.z=5.2;dadSit('rage',{lean:.3,red:.55,pitch:.02});key.position.set(0,1.4,4);key.color.set(0xff6a2a);key.intensity=16;BL(0xdfe8ff,10,[-1,4,6]);A(Y,-.62,5.2,.15,'wide',{k:.42,arm:[1.2,.2],y:0,tear:1});linesOn=.7;let h=headPos(cast[D]);HL(V(-.6,2,7.5),5);C(.1,1.3,11.4,.05,2.35,0,6.0,.05,10)}

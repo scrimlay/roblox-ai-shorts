@@ -1,0 +1,1 @@
+Listened to full export and inspected 20 frames. Phone reveal and caption contrast readable. Local voice still restrained on Leo warning. V1 retained.

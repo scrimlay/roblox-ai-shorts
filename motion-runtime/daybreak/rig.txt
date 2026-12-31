@@ -1,0 +1,93 @@
+const palette=['#ea4a34','#147ac9','#139860','#8542a2','#eda129','#126066','#bd335b','#46429c']
+const faces=new Map(),fabric=new Map()
+function expression(mode,mouth=0,blink=false){
+ let id=[mode,mouth,blink].join()
+ if(faces.has(id))return faces.get(id)
+ let tex=paint(384,256,c=>{
+ c.scale(2,2);c.lineCap='round';c.lineJoin='round'
+ function line(x,y,X,Y,u,v,w=6){c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(X,Y,u,v);c.strokeStyle='#211626';c.lineWidth=w;c.stroke()}
+ function dot(x,y,w,h,col='#211626'){c.fillStyle=col;c.beginPath();c.ellipse(x,y,w,h,0,0,7);c.fill()}
+ let anxious=['sad','scared'].includes(mode),laugh=mode=='laughing'
+ for(let j of [-1,1]){
+ let x=96+j*41
+ if(blink||laugh)line(x-11,55,x,blink?60:40,x+11,55)
+ else if(mode=='scared'||mode=='surprised'){dot(x,51,16,21);dot(x,51,12,17,'#fff');dot(x,53,6,9)}
+ else {dot(x,53,10,mode=='smug'&&j==1?4:15);dot(x-2,48,2,3,'white')}
+ let slope=anxious?9:mode=='angry'?-11:mode=='smug'?6*j:0
+ if(slope||mode=='surprised')line(x-j*13,25-slope,x,20,x+j*14,25+slope,5)
+ if(mode=='scared'){dot(x,79,4,10,'#65daff')}
+ }
+ if(mouth||laugh||mode=='surprised'||mode=='scared'){
+ let w=laugh?30:mouth==2?10:mode=='surprised'?13:21,h=laugh?20:mouth==1?9:16
+ dot(96,91,w,h);dot(96,91+h*.55,w*.59,h*.33,'#fb6675')
+ if(laugh||mouth==1)dot(96,91-h*.46,w*.68,h*.28,'white')
+ }else if(mode=='happy'||mode=='smug')line(68,mode=='happy'?84:98,96,119,124,82)
+ else line(76,96,96,anxious?72:mode=='angry'?81:96,116,96)
+ })
+ faces.set(id,tex);return tex
+}
+function wardrobe(id,part,front){
+ let color=palette[id%8],skin=['#ffc094','#ffd0a4','#a95a37','#efad79','#c77d55'][id%5],leg=part=='leg',arm=part=='arm'
+ let key=[id,part,front].join()
+ if(fabric.has(key))return fabric.get(key)
+ let map=paint(256,512,c=>{
+ let rect=(x,y,w,h,col)=>{c.fillStyle=col;c.fillRect(x,y,w,h)}
+ let path=(pts,col,w=4)=>{c.beginPath();for(let [x,y]of pts)c.lineTo(x,y);c.strokeStyle=col;c.lineWidth=w;c.stroke()}
+ let trim=['#ffda62','#eefaff','#abed69','#ffe0e0'][id%4],base=leg?['#23304d','#2b4971','#31274b'][id%3]:color
+ rect(0,0,256,512,base)
+ for(let y=1;y<512;y+=4)rect(0,y,256,1,'#ffffff0c')
+ if(leg){
+ rect(0,0,256,33,'#191929');rect(0,404,256,108,base);rect(0,414,256,78,color);rect(0,486,256,26,'#fff9e9')
+ if(front){path([[16,34],[16,110],[120,85],[139,35]],'#afafbc',3)
+ for(let y of [430,448,466])rect(72,y,112,7,'#fff')}
+ path([[0,350],[204,327],[0,370]],'#0002',9)
+ }else{
+ if(id%3==1){for(let y of [120,172,224])rect(0,y,256,22,trim)}
+ if(arm){rect(0,290,256,32,trim);rect(0,330,256,30,'#17183166');rect(0,360,256,152,skin);rect(0,392,256,48,'#18203b');rect(0,404,256,22,'#58dfef')}
+ else{
+ rect(0,456,256,56,'#18163144');rect(0,481,256,8,trim)
+ if(front){path([[61,0],[128,110],[195,0]],trim,13)
+ rect(125,95,6,400,'#25314b');rect(123,106,10,36,'#fff')
+ for(let j of [-1,1]){let x=128+j*42;path([[x,310],[x+j*40,361],[x+j*40,423],[x,423]],'#24182b77',5);rect(x,58,5,120,trim);rect(x-2,157,9,27,'white')}
+ rect(178,198,41,36,trim);rect(188,206,21,19,base)
+ }}
+ }
+ let shade=c.createLinearGradient(0,0,0,512);shade.addColorStop(0,'#110d2940');shade.addColorStop(.28,'#ffffff09');shade.addColorStop(.89,'#09122d12');shade.addColorStop(1,'#16112735');rect(0,0,256,512,shade)
+ })
+ let mat=new T.MeshStandardMaterial({map,roughness:.81});fabric.set(key,mat);return mat
+}
+function actor(id){
+ let g=group(s),arms=[],legs=[],h=group(g,0,1.72,0),skin=['#ffc094','#ffd0a4','#a95a37','#efad79','#c77d55'][id%5]
+ function dress(p,y,w,part){
+ let o=shape(p,0,y,0,w,2,1,white,.055),side=wardrobe(id,part,false)
+ let cap=new T.MeshStandardMaterial({color:part=='leg'?0x212439:palette[id%8],roughness:.78})
+ o.material=[side,side,cap,part=='arm'?new T.MeshStandardMaterial({color:skin}):cap,wardrobe(id,part,true),side]
+ }
+ dress(g,0,2,'torso')
+ for(let j of [-1,1]){
+ let a=group(g,1.5*j,.78,0),l=group(g,.5*j,-1,0);arms.push(a);legs.push(l);dress(a,-.78,1,'arm');dress(l,-1,1,'leg')
+ }
+ shape(h,0,0,0,1.76,1.48,1.48,skin,.29)
+ let mask=decal(h,0,-.094,.743,1.55,1.06,expression('neutral'));mask.material.depthWrite=false
+ let hair=group(h,0,.45,0),shade=[0x54202a,0x261929,0x80401e,0x33162e,0xc67725,0x151725][id%6]
+ ball(hair,0,.14,-.14,1.99,1.16,1.77,shade)
+ function lock(x,y,z,w,len,rot,k){
+ let pts=[[.02,-.57],[.33,-.26],[.49,.01],[.46,.28],[.27,.43],[.01,.5]].map(([r,y])=>new T.Vector2(r,y))
+ let geo=new T.LatheGeometry(pts,9),v=geo.attributes.position
+ for(let n=0;n<v.count;n++)v.setX(n,v.getX(n)+.56*v.getY(n)**2)
+ geo.computeVertexNormals()
+ let o=add(hair,new T.Mesh(geo,new T.MeshStandardMaterial({color:shade,roughness:.63})),x,y,z)
+ o.scale.set(w,len,w*.83);o.rotation.set(-.2,0,rot)
+ }
+ for(let j of [-1,1]){
+ lock(.8*j,-.19,.05,.49,id%4==0?1.85:1.09,.1*j)
+ if(id%4==0){ball(hair,.84*j,.26,-.35,.96,1,.96,shade);lock(j*.96,-.59,-.39,.83,1.94,.21*j)}
+ }
+ for(let k=-3;k<=3;k++)lock(k*.229,.12+.09*cos(k+id),.59-.026*k*k,.55,.72+.18*cos(id+k*3),id%2?.57:-.45+.11*k)
+ if(id%4==1)for(let k=-2;k<=2;k++)lock(k*.29,.55,.1,.68,1.04,2.52+.13*k)
+ if(id%4==2)for(let k=-2;k<=2;k++)ball(hair,k*.35,.34,.34,.68,.85,.72,shade)
+ if(id%4==3){ball(hair,0,.5,-.68,1.22,1.36,1.22,shade);ball(hair,0,-.37,-.64,1.94,2.14,.82,shade)}
+ g.traverse(o=>{if(o.isMesh&&o!=mask){o.castShadow=true;o.receiveShadow=true}})
+ return {id,g,h,hair,mask,arms,legs,eyes:[new T.Object3D(),new T.Object3D()],brows:[new T.Object3D(),new T.Object3D()],tears:[new T.Object3D(),new T.Object3D()],jaw:new T.Object3D(),smile:{},pow:{},spark:{},locks:[]}
+}
+

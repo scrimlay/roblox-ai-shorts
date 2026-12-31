@@ -1,0 +1,1 @@
+Headless WebGL. 40 seconds 1080x1920, full audio listened, sampled poses and final sign transition. 960 motion records, 160 samples, transcript via Claude junction. 24 dense samples via Codex. No live app invocation. Simplified block movement.

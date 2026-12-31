@@ -1,0 +1,66 @@
+{
+ "objective": "Finish 012 v2 with full-body movement and package it for the owner to upload",
+ "kind": "general",
+ "criteria": [
+  {
+   "name": "45 beats, 3472 frames at 1080x1920, all sampled",
+   "met": true,
+   "evidence": [
+    "final-streams.log",
+    "review-final.jpg"
+   ]
+  },
+  {
+   "name": "blocked cameras fixed",
+   "met": true,
+   "evidence": [
+    "p.jpg",
+    "p2.jpg",
+    "q2.jpg"
+   ]
+  },
+  {
+   "name": "speech matches script, sound in range",
+   "met": true,
+   "evidence": [
+    "score.log",
+    "final-loudness.log"
+   ]
+  }
+ ],
+ "iteration": 1,
+ "max_iterations": 3,
+ "modified_files": [
+  "shots.js",
+  "sound45.py",
+  "captions.py",
+  "verify.py"
+ ],
+ "evidence": {
+  "build": {
+   "status": "pass",
+   "files": [
+    "final.mp4",
+    "final-streams.log"
+   ]
+  },
+  "tests": {
+   "status": "pass",
+   "files": [
+    "score.log",
+    "decode-final.log",
+    "final-loudness.log"
+   ]
+  },
+  "regression": {
+   "status": "pass",
+   "files": [
+    "old-012.log",
+    "review-final.jpg"
+   ]
+  }
+ },
+ "outstanding_defects": [],
+ "blocker": null,
+ "next_action": "Owner uploads"
+}

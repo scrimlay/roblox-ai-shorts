@@ -1,0 +1,242 @@
+[
+    {
+        "Hash":  "2FC41A82395F1827E8590762A1477F4DC0B131062AE52B984F2CDA7F1910F0BD",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\story.mjs"
+    },
+    {
+        "Hash":  "F388ADF0A7883B4F1CF5CEDCE14E7C2AD9939803004F499AE115492534E65C9D",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\cuts.json"
+    },
+    {
+        "Hash":  "6B78284D47D12676E7794EA15BD2CF31A9D5EF739061E0B1D14FE599CEBDF14A",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\speech.json"
+    },
+    {
+        "Hash":  "A77542B6AE28E18EB527DA50874526C9D0B4E4BE92A6F00C18112654A5FFC7B4",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice.npy"
+    },
+    {
+        "Hash":  "C215704E733D46737B41550D5DAD60FE6714C973CDA609EFB9310C1B03B3CFEB",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\words.json"
+    },
+    {
+        "Hash":  "1C7FD55A069CBAAD8A6231FDA948ECE8F085B9B78E5630B244F63D94FABA141C",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\00.wav"
+    },
+    {
+        "Hash":  "217D590E4F61FA3147F756DEEC94757CFFCAB7189ED5CAD777C5D171A2941AFA",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\01.wav"
+    },
+    {
+        "Hash":  "F45A00A2BA7BFF230483844D71146FF0458AE30DFE461BC471A68648CF6CEF8D",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\02.wav"
+    },
+    {
+        "Hash":  "E77E3E33216665FC3E894FB20C99C68A5F4E1C0B5B3D9D249AB59395F70CA509",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\03.wav"
+    },
+    {
+        "Hash":  "D1B3BCA08D3D59977F073029C92C2866C3725279783F0C793ECE571A3075E3FE",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\04.wav"
+    },
+    {
+        "Hash":  "6D831B9435CE9BC2EC7CA69921E09189AB41E16DC05ACF078236170F06E5187F",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\05.wav"
+    },
+    {
+        "Hash":  "4EC00139BD60CE2260952719A417EF52395086CF1F6C6A2F4791A83A76894404",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\06.wav"
+    },
+    {
+        "Hash":  "807664B413936ED48071E1B0632B45258DE9E9078CD8E0670EF4D0E1A64E7EC7",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\07.wav"
+    },
+    {
+        "Hash":  "2F6BBBEB28D2D02116F7BF6D19C8FCAD4D69151B938330BF264171F76FBE2247",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\08.wav"
+    },
+    {
+        "Hash":  "583A73F62CD2F39EF53663909C30985B8C5D49BF79E9C0989DB909F59367623B",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\09.wav"
+    },
+    {
+        "Hash":  "0D3C7EE1687F2AA2FE21B95E25661DE859CF4940B89E2FDF1DBC267EB290EF5F",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\10.wav"
+    },
+    {
+        "Hash":  "8A10060B914B2FAE5BC921A29BB32B8FB70AFDA6AD20DCAD3DF9F8BF72C2FDE8",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\11.wav"
+    },
+    {
+        "Hash":  "E7D7A1860EC621B5DAC94E3DC8F352DBAA08D60706FF088F91C6D4145E0F8E84",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\12.wav"
+    },
+    {
+        "Hash":  "C234A5FFBE9BB5D7D886CCBE74FBAACC8BF20C2AC81DCF1AD0A9B2FD3713C9EC",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\13.wav"
+    },
+    {
+        "Hash":  "0E292D221F7F9B260E8D10129E4B2B1F7BFF2014484DCCBFDC1C0E410C3842D1",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\14.wav"
+    },
+    {
+        "Hash":  "627DD1355D3F1DBDE638DAF4387C505061F87ADDC71E7DCFCDA77EA8D0068D98",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\15.wav"
+    },
+    {
+        "Hash":  "8D0F32CAA5BC691936785C4C55B231EAFCDC69BFF1DAAA78D4EFF71FB7D8DBEE",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\16.wav"
+    },
+    {
+        "Hash":  "0350C7B9324BAA68BD6E5032E734B0A485F8E01284EC532837305BE2017B5A26",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\17.wav"
+    },
+    {
+        "Hash":  "24A4B18E9BCA40DAC246E6C7EAF9837E69F6D145FB6F6F4DA02C5EC2E78C0D28",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\18.wav"
+    },
+    {
+        "Hash":  "D9F00F4074C1C7D6559CB267043E4A5C6604444AB39376CE90BF350C3E324F17",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\19.wav"
+    },
+    {
+        "Hash":  "B57C432A3F4B5FE3B99F0486DEC1DB6DDDFFE4A822CD031A58AE959C0B7C5707",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\20.wav"
+    },
+    {
+        "Hash":  "DF730C5FAF1D61637E94DC99C5B5BABAFC34D56645C37D4F7FC7FFEF5DAD8E3B",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\21.wav"
+    },
+    {
+        "Hash":  "C08F6EAC2C2C6D293146D359FBC74A26F845523EFE9394D8209ED96B01702228",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\22.wav"
+    },
+    {
+        "Hash":  "CE0B904934D3BDB2CA706E10A55536442472E06F6C9A5E2C7B20BFCC7B2BC10B",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\23.wav"
+    },
+    {
+        "Hash":  "B4F3B9AFE5BB0E862ABC2D49250BA6BF65B94B31F1101B735EA4DBF2938FAB01",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\24.wav"
+    },
+    {
+        "Hash":  "2062F1A8A26ED372F25521EF33DF89AAE5947B20487307AB0165F446AF411378",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\25.wav"
+    },
+    {
+        "Hash":  "F8398BC2952D28083641032DC95F1AFB6CBF763CF4BF71796419029E6ADAE302",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\26.wav"
+    },
+    {
+        "Hash":  "358B4E34E191BB96AA2F6ABDC02D455B0FB14F145404EF14C5B035C431E56828",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\27.wav"
+    },
+    {
+        "Hash":  "FEBDB251B111119E197D2442028CED467EABF3C11DDEF7656CB428591E9FFD30",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\28.wav"
+    },
+    {
+        "Hash":  "6AE33A5E13A02FDFB9FEEC57BFEF704881A9AA1501CCB037FFBE34CC15A929DB",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\29.wav"
+    },
+    {
+        "Hash":  "331878A8A9BD4006FE9D4238B2C328BB5A19B220464FB96633116CCA05EFE397",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\30.wav"
+    },
+    {
+        "Hash":  "6BBBF20D1B171A0D4A68E7AFD8513B35E52A7B71C4224E19406E884C5B3596E7",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\31.wav"
+    },
+    {
+        "Hash":  "BD08F8B43CA7CAF1C3A2F066E24101A4A8897D8E090BBA573DE145E2DAE8258B",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\32.wav"
+    },
+    {
+        "Hash":  "681AB79B3DA6D109FBFBB0080553E1AE3650F018B85E7A13A4365EFC0CB1EE7D",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\33.wav"
+    },
+    {
+        "Hash":  "063E67E40C866BA789F87BD58C66F76824AECE0295BE0074330AFB3E0C40C47A",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\34.wav"
+    },
+    {
+        "Hash":  "3C8F1D627B81F1537A8F5D7FA7DB506412CF5629F611DF7109D158C09F4F4BAB",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\35.wav"
+    },
+    {
+        "Hash":  "B62CC07EDA23E60B630D9ADAEEAA7D71FE65FB2F6330B1C10249786ABCC30AF3",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\36.wav"
+    },
+    {
+        "Hash":  "51726677B320A43FCDD4A2E09953BE9D6801DF9E1DBB08C1629B5B04671CAE27",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\37.wav"
+    },
+    {
+        "Hash":  "05559B43061E4D508858E1C1FDF5605E3DF7A4115BE019569012005BB842B3F3",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\38.wav"
+    },
+    {
+        "Hash":  "886390FC2DAFBB0AD50147EF5B3D1756DFB647EBBEA0BB862E451C4D9897CC87",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\39.wav"
+    },
+    {
+        "Hash":  "4089D985E960B75DD017302204948CA5FC9DDE6A6F18B9EEA1D4A8F2F69F065B",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\40.wav"
+    },
+    {
+        "Hash":  "3029E9AA0A0091ACC3B7737BA47F73601E6F645972DE5E5A48811097C84C1C19",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\41.wav"
+    },
+    {
+        "Hash":  "53AFFF174396EFF14297C1BCF1D1D064DCCE15B1F2876799768B265177D9F372",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\42.wav"
+    },
+    {
+        "Hash":  "3CA120B9B028DD5A73F92012DC0CA11A0CDC3248FBCB50F43FDF9D191C52E303",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\43.wav"
+    },
+    {
+        "Hash":  "D43FE9F7F0B7CDA6CC6A20B1DC15F091ADE2E08882F9DA3C73174C4E67CA5D73",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\44.wav"
+    },
+    {
+        "Hash":  "9557BD9249FE26A24BB4A39F217AF48F16A2EDA9E0409CDCA9994654417FB3D8",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\45.wav"
+    },
+    {
+        "Hash":  "3CE953057E3B271EEA8F42E938FEC0B43957BB6EAEAB56C585DC200B04D477FF",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\46.wav"
+    },
+    {
+        "Hash":  "519FB943D8F52C3E9C2A26C13FB9FE1D5B76EDAB8A60C18C5D0F319D46F7F5A9",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\47.wav"
+    },
+    {
+        "Hash":  "FEC8665D1409F1B79BAC6CC8EA094AABB3B38AF77C63F2C9BB7CE63A35EDB132",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\48.wav"
+    },
+    {
+        "Hash":  "01D39933BFF0022CBC81DDB94DE825654372EA90421851A61949597FF6301F44",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\49.wav"
+    },
+    {
+        "Hash":  "72B8623B7FFBFAFD7EBC928BED117DEF06473680FF5664B13351C35D7D8DFAD7",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\50.wav"
+    },
+    {
+        "Hash":  "EF9CE3A9222FA35B259E9473D870577D32873109B05FC4390B48F4FE39B287BA",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\51.wav"
+    },
+    {
+        "Hash":  "DA3955A3180626258AD262167081846C7BA9FBAE907FED9A826A764EFE3427EA",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\52.wav"
+    },
+    {
+        "Hash":  "1C7FD55A069CBAAD8A6231FDA948ECE8F085B9B78E5630B244F63D94FABA141C",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\53.wav"
+    },
+    {
+        "Hash":  "C68AD8BC3F7657F953DAAF33C0BFC478C357AA96F10A4DDAE77A1EA964487367",
+        "Path":  "D:\\ContentStudio\\ShortFormStudio-v1\\motion-runtime\\fear\\voice\\54.wav"
+    }
+]

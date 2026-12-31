@@ -1,0 +1,66 @@
+{
+ "objective": "In My Town 007 Lost and Found",
+ "kind": "general",
+ "criteria": [
+  {
+   "name": "Full 142 s video with voice, music, captions",
+   "met": true,
+   "evidence": [
+    "review.mp4",
+    "audio-check.txt"
+   ]
+  },
+  {
+   "name": "Clipping measured and main hits fixed",
+   "met": true,
+   "evidence": [
+    "clips.txt"
+   ]
+  },
+  {
+   "name": "Final frames inspected",
+   "met": true,
+   "evidence": [
+    "final.jpg"
+   ]
+  }
+ ],
+ "iteration": 1,
+ "max_iterations": 3,
+ "modified_files": [
+  "shots.js",
+  "people.js",
+  "town.js",
+  "sound.py",
+  "captions.py",
+  "cover.js",
+  "cover.py"
+ ],
+ "evidence": {
+  "build": {
+   "status": "pass",
+   "files": [
+    "review.mp4"
+   ]
+  },
+  "tests": {
+   "status": "pass",
+   "files": [
+    "audio-check.txt",
+    "clips.txt"
+   ]
+  },
+  "regression": {
+   "status": "pass",
+   "files": [
+    "final.jpg"
+   ]
+  }
+ },
+ "outstanding_defects": [
+  "Small limb overlaps under about .2 units remain in some shots",
+  "Not watched in real time"
+ ],
+ "blocker": null,
+ "next_action": "User viewing"
+}
